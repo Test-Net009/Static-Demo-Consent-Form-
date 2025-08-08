@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="english">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercedes-Benz  - Consent Form</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="consent">
+  <div class="consent email-wrapper">
+  <input type="email" id="inputEmail" placeholder="Enter your email" required />
+</div>
+  <div class="card">
+    <div class="logo-language-wrapper">
+      <div class="language-selector">
+        <select id="languageDropdown">
+          <option value="english">English</option><option value="marathi">Marathi</option><option value="hindi">Hindi</option><option value="telugu">Telugu</option>
+        </select>
+      </div>
+
+      <div class="logo-container center">
+        <img src="https://qa-hs.qhtpl.com/cpm-api/upload/v1/fileDownloads?fileUrl=hdfs://sdp-hdfs-namenode.hdfs.svc.cluster.local:9820/jars/1753945823078_Logo.png" class="logo">
+        <span class="company-name" data-translate="companyName">Mercedes-Benz </span>
+      </div>
+    </div>
+
+    <!-- Permissions -->
+    <div id="permissions">
+      
+          <div class="permission-block">
+            <p data-translate-text="688b1db1428a4c7ece28fb94"><p>1) Gender:</p> <span class="mandatory">*</span></p>
+            
+            <label class="radio-label">
+              <input type="radio" name="688b1db1428a4c7ece28fb94" value="Male" data-translate-option="688b1db1428a4c7ece28fb94"> Male
+            </label>
+          
+            <label class="radio-label">
+              <input type="radio" name="688b1db1428a4c7ece28fb94" value="Female" data-translate-option="688b1db1428a4c7ece28fb94"> Female
+            </label>
+          
+            <label class="radio-label">
+              <input type="radio" name="688b1db1428a4c7ece28fb94" value="Other" data-translate-option="688b1db1428a4c7ece28fb94"> Other
+            </label>
+          
+          </div>
+        
+          <div class="permission-block">
+            <p data-translate-text="688b1db1428a4c7ece28fb95"><p>2) Which one(s) do you prefer to be contacted by</p><p></p></p>
+            
+            <label class="checkbox-label">
+              <input type="checkbox" name="688b1db1428a4c7ece28fb95" value="Phone" data-translate-option="688b1db1428a4c7ece28fb95"> Phone
+            </label>
+          
+            <label class="checkbox-label">
+              <input type="checkbox" name="688b1db1428a4c7ece28fb95" value="Email" data-translate-option="688b1db1428a4c7ece28fb95"> Email
+            </label>
+          
+            <label class="checkbox-label">
+              <input type="checkbox" name="688b1db1428a4c7ece28fb95" value="Post" data-translate-option="688b1db1428a4c7ece28fb95"> Post
+            </label>
+          
+            <label class="checkbox-label">
+              <input type="checkbox" name="688b1db1428a4c7ece28fb95" value="SMS" data-translate-option="688b1db1428a4c7ece28fb95"> SMS
+            </label>
+          
+          </div>
+        
+          <div class="permission-block">
+            <p data-translate-text="688b1db1428a4c7ece28fb96"><p>Employment Status of patient</p></p>
+            
+            <select class="dropdown" name="688b1db1428a4c7ece28fb96" data-translate-dropdown="688b1db1428a4c7ece28fb96">
+              <option value="Employed">Employed</option><option value="Unemployed">Unemployed</option><option value="Retried">Retried</option><option value="Other">Other</option>
+            </select>
+          
+          </div>
+        
+    </div>
+
+    <div id="error-message" class="error-message"></div>
+
+     <div id="toast" style="
+      visibility: hidden;
+      min-width: 175px;
+      margin-left: -125px;
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      border-radius: 4px;
+      padding: 16px;
+      position: fixed;
+      z-index: 1000;
+      right:10px;
+      top:10px;
+      font-size: 12px;
+    "></div>
+
+
+    <!-- Buttons -->
+    <div class="button-group">
+<button type="button" class="cancel" data-translate="cancelBtn"
+  >
+  Cancel
+</button>
+ 
+<button type="submit" class="submit" id="submitButton" data-translate="submitBtn"
+  >
+  Submit
+</button>
+</div>
+
+  </div>
+</div>
+  <script src="script.js"></script>
+
+</body>
+</html>
