@@ -1,42 +1,19 @@
-/* Base font for the form */
-.consent,
-.consent * {
+
+.consent, .consent * {
   font-family: Calibri, sans-serif;
 }
 
-/* Center the page and background */
 body {
-  margin: 0;
-  padding: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 100vh;
-  background-color: #f4f4f4;
-  box-sizing: border-box;
+  height: 127vh;
+  width: 400px;
 }
 
-/* Outer wrapper of the form */
 .consent {
   background-color: #f4f4f4;
-  width: 100%;
-  max-width: 500px;
-  padding: 20px;
-  box-sizing: border-box;
+  margin: 0;
+  border: none;
 }
 
-/* Email input style */
-.consent input[type="email"] {
-  width: 100%;
-  padding: 10px;
-  font-size: 14px;
-  margin-bottom: 15px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  box-sizing: border-box;
-}
-
-/* Custom multiselect styles */
 .consent .custom-multiselect-wrapper {
   position: relative;
   width: 250px;
@@ -112,16 +89,15 @@ body {
   background: #f0f0f0;
 }
 
-/* Card style */
 .consent .card {
   position: relative;
   background: white;
   padding: 20px;
   width: auto;
   border-radius: 8px;
+  // text-align: center;
 }
 
-/* Branding and language selector layout */
 .consent .card .logo-language-wrapper {
   position: static;
   width: 100%;
@@ -152,14 +128,15 @@ body {
 
 .consent .card .logo-language-wrapper .logo-container .logo {
   width: 44.04px;
+  height: 32px;
   max-width: 100px;
   height: auto;
 }
 
 .consent .card .logo-language-wrapper .logo-container .company-name {
-  font-size: 22px;
+  font-size: 18px;
   font-weight: normal;
-  color: #f44336;
+  color: #ef5350;
   display: block;
   margin-bottom: 10px;
 }
@@ -177,7 +154,6 @@ body {
   border: 1px solid #ccc;
 }
 
-/* Inputs */
 .consent .card .checkbox-label,
 .consent .card .radio-label {
   display: flex;
@@ -198,7 +174,6 @@ body {
   margin-right: 8px;
 }
 
-/* Dropdown */
 .consent .card select.dropdown {
   width: 100%;
   padding: 5px;
@@ -208,13 +183,12 @@ body {
   margin-top: 5px;
 }
 
-/* Questions */
 .consent .card p {
   font-size: 14px;
   font-weight: 500;
   text-align: left;
   margin-bottom: 6px;
-  display: inline;
+  display:inline;
 }
 
 .consent .card .mandatory {
@@ -223,7 +197,6 @@ body {
   margin-left: 2px;
 }
 
-/* Errors */
 .consent .card .error-message {
   color: red;
   font-size: 12px;
@@ -244,10 +217,9 @@ body {
   border: 1px solid red !important;
 }
 
-/* Buttons */
 .consent .card .button-group {
   display: flex;
-  justify-content: center;
+  justify-content: right;
   margin-top: 15px;
 }
 
@@ -260,10 +232,10 @@ body {
 }
 
 .consent .card .button-group .cancel {
-  background: #9ccc65;
+  background: #e0f2f1;
   margin-right: 4px;
-  border: 1px solid #66bb6a;
-  color: #404040;
+  border: 1px solid #404040;
+  color: #ffee58;
   font-size: 14px;
   font-weight: normal;
   max-width: 110px;
@@ -273,44 +245,13 @@ body {
 }
 
 .consent .card .button-group .submit {
-  background: #43a047;
-  border: 1px solid #7cb342;
-  color: #404040;
+  background: #ede7f6;
+  border: 1px solid #404040;
+  color: #ffeb3b;
   font-size: 14px;
   font-weight: normal;
   max-width: 110px;
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
-}
-
-/* Toast (kept inline in HTML, but styling retained here just in case) */
-#toast {
-  visibility: hidden;
-  min-width: 175px;
-  margin-left: -125px;
-  background-color: #333;
-  color: #fff;
-  text-align: center;
-  border-radius: 4px;
-  padding: 16px;
-  position: fixed;
-  z-index: 1000;
-  right: 10px;
-  top: 10px;
-  font-size: 12px;
-}
-
-.consent .email-wrapper {
-  width: 100%;
-  margin-bottom: 16px;
-}
-
-.consent .email-wrapper input[type="email"] {
-  width: 100%;
-  padding: 10px;
-  font-size: 14px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  box-sizing: border-box;
 }
