@@ -1,6 +1,6 @@
 
 .consent, .consent * {
-  font-family: Calibri, sans-serif;
+  font-family: Arial, sans-serif;
 }
 
 body {
@@ -136,7 +136,7 @@ body {
 .consent .card .logo-language-wrapper .logo-container .company-name {
   font-size: 18px;
   font-weight: normal;
-  color: #ef5350;
+  color: #0d47a1;
   display: block;
   margin-bottom: 10px;
 }
@@ -232,10 +232,10 @@ body {
 }
 
 .consent .card .button-group .cancel {
-  background: #e0f2f1;
+  background: #1a237e;
   margin-right: 4px;
-  border: 1px solid #404040;
-  color: #ffee58;
+  border: 1px solid #1a237e;
+  color: #e3f2fd;
   font-size: 14px;
   font-weight: normal;
   max-width: 110px;
@@ -245,9 +245,9 @@ body {
 }
 
 .consent .card .button-group .submit {
-  background: #ede7f6;
-  border: 1px solid #404040;
-  color: #ffeb3b;
+  background: #1a237e;
+  border: 1px solid #1a237e;
+  color: #e3f2fd;
   font-size: 14px;
   font-weight: normal;
   max-width: 110px;
